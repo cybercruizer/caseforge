@@ -1,4 +1,4 @@
-import { getScrewSpec } from '../data/components';
+import { getScrewSpec } from '../catalog/components';
 import {
   ClosureConfig,
   ComponentPort,

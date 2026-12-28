@@ -20,7 +20,7 @@ import type { ComponentCollision } from '../utils/layout';
 import {
   CATEGORY_LABELS,
   MATERIAL_FINISHES,
-} from '../data/components';
+} from '../catalog/components';
 import {
   CaseProject,
   ClosureConfig,

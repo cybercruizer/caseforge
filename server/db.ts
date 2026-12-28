@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
-import { BUILTIN_COMPONENTS, PRESET_TEMPLATES } from '../src/data/components.ts';
+import { BUILTIN_COMPONENTS, PRESET_TEMPLATES } from '../src/catalog/components.ts';
 import type {
   CaseProject,
   ComponentCategory,

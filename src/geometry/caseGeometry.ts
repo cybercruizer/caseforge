@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
-import { getScrewSpec } from '../data/components';
+import { getScrewSpec } from '../catalog/components';
 import {
   ClosureConfig,
   ComputedDimensions,

@@ -14,7 +14,7 @@ import {
   BUILTIN_COMPONENTS,
   MATERIAL_FINISHES,
   PRESET_TEMPLATES,
-} from './data/components';
+} from './catalog/components';
 import { buildEnclosureGeometries } from './geometry/caseGeometry';
 import {
   autoArrangePlacements,
