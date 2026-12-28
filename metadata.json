@@ -1,0 +1,6 @@
+{
+  "name": "CaseForge",
+  "description": "Parametric 3D electronics enclosure designer for ESP8266, Wemos D1 Mini, ESP32, RTC modules, sensors, and custom boards with snap-fit, screw, and hinge closures plus print-ready STL/OBJ export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
